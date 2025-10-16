@@ -1,0 +1,15 @@
+2025-03-27 01:00:52,872 INFO: Processing input: what you can help me [in D:\college\Col_Projects\F010\chatbot\app.py:61]
+2025-03-27 01:01:11,091 INFO: NLU results: {'intent': [{'label': 'LABEL_1', 'score': 0.5459810495376587}], 'entities': [], 'sentiment': [{'label': 'POSITIVE', 'score': 0.9892712831497192}]} [in D:\college\Col_Projects\F010\chatbot\app.py:73]
+2025-03-27 01:01:14,775 INFO: Generated response: [{'name': 'labels', 'value': '1', }]
+
+The user's intention is [ {'label' : 'LABELS_1' } ]
+
+This is a simple example of how to use the label to indicate a label.
+
+Example:
+.label { label : 'labelled' }
+
+You can use the labels to indicate the label of a label:
+,
+
+, {'name' : { ' [in D:\college\Col_Projects\F010\chatbot\app.py:85]
